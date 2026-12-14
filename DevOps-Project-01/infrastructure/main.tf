@@ -13,7 +13,7 @@ terraform {
     # Update these values according to your setup
     # bucket = "your-terraform-state-bucket"
     # key    = "java-app/terraform.tfstate"
-    # region = "us-east-1"
+      region = "ap-south-1"
   }
 }
 
